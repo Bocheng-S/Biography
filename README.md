@@ -17,7 +17,9 @@ BA Candidate in Diplomacy
 ### | Core Interests
 
 Security Studiees
+
 Comparative Authoritarianism
+
 Political Science Methodology
 
 ### | Research Topics of Interest
