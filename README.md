@@ -16,11 +16,11 @@ BA Candidate in Diplomacy
 
 ### | Core Interests
 
-Security Studiees
+-Security Studiees
 
-Comparative Authoritarianism
+-Comparative Authoritarianism
 
-Political Science Methodology
+-Political Science Methodology
 
 ### | Research Topics of Interest
 
