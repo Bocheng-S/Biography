@@ -47,4 +47,4 @@ BA Candidate in Diplomacy
 
 ---
 
-> *Last updated: August 2026*
+> *Last updated: December 2026*
